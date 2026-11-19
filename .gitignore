@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage*
+htmlcov/
+build/
+dist/
+
+# Local environment
+.venv/
+.env
+.env.*
+!.env.example
+
+# Datasets, checkpoints, caches and logs are not distributed
+/data/
+/artifacts/
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.onnx
+*.hdf5
+*.h5
+*.mat
+*.tar
+*.tar.gz
+*.zip
+*.log
+*.out
+*.err
+events.out.tfevents.*
+*.part
+*.tmp
+
+# Credentials
+*.pem
+*.key
+
+# Editor and OS files
+.DS_Store
+*.swp
+*~
